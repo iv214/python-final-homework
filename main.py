@@ -16,15 +16,6 @@ def sha256(file_path: pathlib.Path) -> str:
     with file_path.open("rb") as f:
         return hashlib.file_digest(f, "sha256").hexdigest()
 
-
-# vt usage
-# file = client.get_object(f"/files/{hash}")
-# analysis = client.scan_file(f, wait_for_completion=True)
-# url = client.get_object(f"/urls/{url_id}")
-# url_id = vt.url_id(url_str)
-# analysis = client.scan_url(url, wait_for_completion=True)
-
-
 def block_ip(ip):
     # TODO: actual blocking
     logger.info(f"IP {ip} (был бы) заблокирован.")
